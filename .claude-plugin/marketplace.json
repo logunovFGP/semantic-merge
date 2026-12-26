@@ -1,0 +1,12 @@
+{
+  "name": "logunovfgp",
+  "description": "Agent skills by logunovFGP",
+  "owner": { "name": "logunovFGP" },
+  "plugins": [
+    {
+      "name": "semantic-merge",
+      "source": "./",
+      "description": "Merge by meaning instead of by lines: work out what each side intended, compose the intents, and prove that both survive."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "semantic-merge",
+  "version": "1.0.0",
+  "description": "Merge by meaning instead of by lines: work out what each side intended, compose the intents, and prove that both survive.",
+  "author": { "name": "logunovFGP", "url": "https://github.com/logunovFGP" },
+  "homepage": "https://github.com/logunovFGP/semantic-merge",
+  "repository": "https://github.com/logunovFGP/semantic-merge",
+  "license": "MIT",
+  "keywords": ["git", "merge", "rebase", "cherry-pick", "merge-conflicts", "code-review"]
+}
