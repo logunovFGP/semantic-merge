@@ -2,7 +2,7 @@
 
 **A skill for coding agents that merges by meaning, not by lines.**
 
-[![skills.sh installs](https://skills.sh/b/logunovFGP/semantic-merge)](https://skills.sh/logunovFGP/semantic-merge)
+[![Installs](https://shieldcn.dev/skills/installs/logunovFGP/semantic-merge/semantic-merge.svg)](https://www.skills.sh/logunovfgp/semantic-merge)
 [![Downloads](https://img.shields.io/github/downloads/logunovFGP/semantic-merge/total?label=zip%20downloads)](https://github.com/logunovFGP/semantic-merge/releases)
 [![Release](https://img.shields.io/github/v/release/logunovFGP/semantic-merge)](https://github.com/logunovFGP/semantic-merge/releases/latest)
 [![Stars](https://img.shields.io/github/stars/logunovFGP/semantic-merge?style=flat)](https://github.com/logunovFGP/semantic-merge/stargazers)
@@ -23,14 +23,18 @@ Resolving conflict markers covers the top row only. This skill is mostly about t
 One branch changes prices from float dollars to integer cents, because the totals were off by a cent:
 
 ```python
-CATALOG = {"mug": 999, "poster": 2450, "sticker": 75}   # was 9.99, 24.50, 0.75
+# was {"mug": 9.99, "poster": 24.50, ...}
+CATALOG = {"mug": 999, "poster": 2450, ...}
 ```
 
 Meanwhile another branch adds a CSV export and free shipping from $50, both written for dollars:
 
 ```python
-f"{order_total(order['lines']):.2f}"                    # export.py, new file
-return 0.0 if total >= 50.0 else 4.99                   # shipping.py, new file
+# export.py, new file
+f"{order_total(order['lines']):.2f}"
+
+# shipping.py, new file
+return 0.0 if total >= 50.0 else 4.99
 ```
 
 Git has nothing to say about `export.py` and `shipping.py`: they are new files. The branch's own tests for them pass after the merge. And the shop now
